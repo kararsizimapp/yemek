@@ -1,0 +1,6 @@
+{
+  "name": "Haziran 2026 Yemek Listesi",
+  "description": "Haziran 2026 interaktif yemek listesi, detaylı menü içerikleri, kalori tahminleri ve haftalık alışveriş listesi asistanı.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
