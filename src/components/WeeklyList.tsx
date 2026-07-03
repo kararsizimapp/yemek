@@ -48,12 +48,12 @@ export default function WeeklyList({
     : menuData.filter(day => getWeekNumber(day.date) === activeWeek);
 
   const weeks = [
-    { label: "Tüm Haziran", value: 0 },
-    { label: "1. Hafta (01-07 Haz)", value: 1 },
-    { label: "2. Hafta (08-14 Haz)", value: 2 },
-    { label: "3. Hafta (15-21 Haz)", value: 3 },
-    { label: "4. Hafta (22-28 Haz)", value: 4 },
-    { label: "5. Hafta (29-30 Haz)", value: 5 }
+    { label: "Tüm Temmuz", value: 0 },
+    { label: "1. Hafta (01-07 Tem)", value: 1 },
+    { label: "2. Hafta (08-14 Tem)", value: 2 },
+    { label: "3. Hafta (15-21 Tem)", value: 3 },
+    { label: "4. Hafta (22-28 Tem)", value: 4 },
+    { label: "5. Hafta (29-31 Tem)", value: 5 }
   ];
 
   return (
@@ -93,29 +93,41 @@ export default function WeeklyList({
           const userDayRate = ratings[day.date]?.rating || 0;
 
           // Toplam günlük kalori
-          const totalDayCals = day.isWeekend ? 0 :
+          const totalDayCals = (day.isWeekend || day.date === "2026-07-15") ? 0 :
+            (day.soup ? getDishCalories(day.soup) : 0) +
             getDishCalories(day.mainDish) +
             getDishCalories(day.sideDish) +
             getDishCalories(day.saladAppetizer) +
             getDishCalories(day.dessertFruitBeverage);
 
-          if (day.isWeekend) {
+          if (day.isWeekend || day.date === "2026-07-15") {
+            const isHoliday = day.date === "2026-07-15";
             return (
               <div
                 key={day.date}
-                className="p-4 sm:p-5 rounded-2xl bg-rose-500/[0.03] border border-rose-100 flex items-center justify-between text-rose-800 transition-all"
+                className={`p-4 sm:p-5 rounded-2xl flex items-center justify-between transition-all ${
+                  isHoliday 
+                    ? "bg-amber-500/[0.03] border-amber-100 text-amber-800" 
+                    : "bg-rose-500/[0.03] border-rose-100 text-rose-800"
+                }`}
               >
                 <div className="flex items-center gap-3">
-                  <div className="p-2 sm:p-3 bg-rose-100 text-rose-700 rounded-xl">
+                  <div className={`p-2 sm:p-3 rounded-xl ${isHoliday ? "bg-amber-100 text-amber-700" : "bg-rose-100 text-rose-700"}`}>
                     <CalendarDays className="w-5 h-5" />
                   </div>
                   <div>
                     <h5 className="text-sm font-bold">{day.date.split('-').reverse().join('.')} {day.dayName}</h5>
-                    <p className="text-xs text-rose-600 font-medium">Hafta sonu tatili nedeniyle servis kapalısıdır.</p>
+                    <p className={`text-xs font-medium ${isHoliday ? "text-amber-600" : "text-rose-600"}`}>
+                      {isHoliday 
+                        ? "15 Temmuz Demokrasi ve Milli Birlik Günü Resmi Tatili nedeniyle servis kapalıdır." 
+                        : "Hafta sonu tatili nedeniyle servis kapalıdır."}
+                    </p>
                   </div>
                 </div>
-                <div className="text-sm font-bold bg-rose-100/60 px-3 py-1 rounded-full flex items-center gap-1.5 font-mono text-rose-700">
-                  <Moon className="w-3.5 h-3.5" /> KAPALI
+                <div className={`text-sm font-bold px-3 py-1 rounded-full flex items-center gap-1.5 font-mono ${
+                  isHoliday ? "bg-amber-100/60 text-amber-700" : "bg-rose-100/60 text-rose-700"
+                }`}>
+                  <Moon className="w-3.5 h-3.5" /> {isHoliday ? "RESMİ TATİL" : "KAPALI"}
                 </div>
               </div>
             );
@@ -138,7 +150,7 @@ export default function WeeklyList({
                   isSelected ? "bg-indigo-600 text-white" : "bg-slate-100 text-slate-800 group-hover:bg-slate-200"
                 }`}>
                   <span className="block text-xs font-mono leading-none">{day.date.split('-')[2]}</span>
-                  <span className="block text-[8px] font-bold uppercase mt-1">Haz</span>
+                  <span className="block text-[8px] font-bold uppercase mt-1">Tem</span>
                 </div>
                 <div>
                   <h5 className={`text-sm font-bold tracking-tight ${isSelected ? "text-indigo-950" : "text-slate-800"}`}>
@@ -158,11 +170,16 @@ export default function WeeklyList({
                     {getDishEmoji(day.mainDish)}
                   </span>
                   <div className="min-w-0">
+                    {day.soup && (
+                      <span className="text-[10px] font-bold text-indigo-600 block leading-none mb-0.5">
+                        🥣 {day.soup}
+                      </span>
+                    )}
                     <h6 className="text-sm font-bold text-slate-800 truncate group-hover:text-indigo-900">
                       {day.mainDish}
                     </h6>
                     <span className="text-[10px] font-mono font-medium text-slate-500 block">
-                      {getDishCalories(day.mainDish)} kcal • {DISH_DATABASE[day.mainDish]?.category === 'main' ? 'Et/Sebze' : 'Zengin Protein'}
+                      {getDishCalories(day.mainDish) + (day.soup ? getDishCalories(day.soup) : 0)} kcal • {DISH_DATABASE[day.mainDish]?.category === 'main' ? 'Et/Sebze' : 'Zengin Protein'}
                     </span>
                   </div>
                 </div>

@@ -19,6 +19,7 @@ export interface DishDetails {
 export interface DayMenu {
   date: string; // YYYY-MM-DD
   dayName: 'Pazartesi' | 'Salı' | 'Çarşamba' | 'Perşembe' | 'Cuma' | 'Cumartesi' | 'Pazar';
+  soup?: string;
   mainDish: string;
   sideDish: string;
   saladAppetizer: string;

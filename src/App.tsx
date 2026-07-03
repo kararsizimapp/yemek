@@ -9,13 +9,12 @@ import {
   Calendar, 
   ListOrdered, 
   BarChart3, 
-  Search, 
-  Star 
+  Search 
 } from "lucide-react";
 
 // Tipler ve Veri setleri
 import { DayMenu } from "./types";
-import { JUNE_2026_MENU, DISH_DATABASE } from "./data";
+import { JULY_2026_MENU, DISH_DATABASE } from "./data";
 
 // Alt Bileşenler
 import CalendarView from "./components/CalendarView";
@@ -26,17 +25,14 @@ import StatsDashboard from "./components/StatsDashboard";
 export default function App() {
   // Görünüm sekmesi: calendar, weekly, stats
   const [activeTab, setActiveTab] = useState<"calendar" | "weekly" | "stats">("calendar");
-  const [selectedDate, setSelectedDate] = useState<string>("2026-06-01"); // Varsayılan sistem açılış günü: ilk Pazartesi
+  const [selectedDate, setSelectedDate] = useState<string>("2026-07-01"); // Varsayılan sistem açılış günü: Temmuz'un ilk günü
   const [searchQuery, setSearchQuery] = useState<string>("");
   const [showDrawer, setShowDrawer] = useState<boolean>(false);
   const [ratings, setRatings] = useState<Record<string, { rating: number; review: string }>>({});
   
-  // Kurşun kalem düzeltmeleri her zaman varsayılan olarak aktif/aktifleşmiş olsun
-  const showHandwritten = true;
-
   // Veritabanı verilerini LocalStorage'dan yükleme
   useEffect(() => {
-    const stored = localStorage.getItem("june2026_ratings");
+    const stored = localStorage.getItem("july2026_ratings");
     if (stored) {
       try {
         setRatings(JSON.parse(stored));
@@ -53,18 +49,19 @@ export default function App() {
       [date]: { rating, review }
     };
     setRatings(updated);
-    localStorage.setItem("june2026_ratings", JSON.stringify(updated));
+    localStorage.setItem("july2026_ratings", JSON.stringify(updated));
   };
 
   // Menüyü oluştur
-  const activeMenuData = JUNE_2026_MENU;
+  const activeMenuData = JULY_2026_MENU;
 
-  // Arama motoru süzgeci
+  // Arama motoru süzgeci (Çorbaları da kapsar)
   const filteredMenuData = activeMenuData.filter((day) => {
     if (day.isWeekend) return true; // Hafta sonları listeden silinmesin, yapı bozulmasın
     
     const query = searchQuery.toLowerCase();
     return (
+      (day.soup && day.soup.toLowerCase().includes(query)) ||
       day.mainDish.toLowerCase().includes(query) ||
       day.sideDish.toLowerCase().includes(query) ||
       day.saladAppetizer.toLowerCase().includes(query) ||
@@ -80,14 +77,6 @@ export default function App() {
     setShowDrawer(true);
   };
 
-  // Bugünün menüsü (Sistem tarihi 2026-06-01'i simüle eder)
-  const simulatedTodayDate = "2026-06-01";
-  const todayMenu = activeMenuData.find((d) => d.date === simulatedTodayDate);
-
-  const getDishEmoji = (name: string): string => {
-    return DISH_DATABASE[name]?.imageEmoji || "🍛";
-  };
-
   return (
     <div className="min-h-screen bg-neutral-50 text-neutral-900 font-sans flex flex-col justify-between">
       
@@ -98,12 +87,22 @@ export default function App() {
         <section className="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-6 pb-6 border-b border-neutral-200">
           <div className="space-y-1">
             <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-neutral-950 font-sans leading-none">
-              Haziran 2026 Yemek Listesi
+              Temmuz 2026 Yemek Listesi
             </h1>
           </div>
+
+          {/* Search Box */}
+          <div className="relative w-full lg:w-80">
+            <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-4 h-4 text-slate-400" />
+            <input
+              type="text"
+              placeholder="Yemek, çorba veya tatlı ara..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+              className="w-full pl-9 pr-4 py-2 text-sm bg-white border border-slate-200 rounded-xl focus:outline-none focus:ring-2 focus:ring-indigo-500/20 focus:border-indigo-500 transition-all placeholder:text-slate-400"
+            />
+          </div>
         </section>
-
-
 
         {/* Tablı Navigasyon Menüsü */}
         <section className="space-y-6">
@@ -202,7 +201,7 @@ export default function App() {
         <div className="max-w-7xl mx-auto space-y-4 text-xs">
           <div className="flex justify-center items-center gap-2">
             <span className="text-xl">🛎️</span>
-            <span className="font-bold text-neutral-100">Haziran 2026 Yemek Hizmetleri</span>
+            <span className="font-bold text-neutral-100">Temmuz 2026 Yemek Hizmetleri</span>
           </div>
           <p className="max-w-md mx-auto leading-relaxed">
             Taze malzemeler ve hijyenik koşullarda günlük üretilen yemek hizmetidir.

@@ -7,10 +7,192 @@ import { DishDetails, DayMenu } from './types';
 
 // Genişletilmiş Türk Yemekleri Kütüphanesi
 export const DISH_DATABASE: Record<string, DishDetails> = {
+  // ÇORBALAR
+  "Düğün Çorbası": {
+    id: "dugun-corbasi",
+    name: "Düğün Çorbası",
+    category: "side",
+    calories: 130,
+    protein: 6,
+    carbs: 12,
+    fat: 5,
+    ingredients: ["Kuzu eti", "Un", "Yoğurt", "Yumurta", "Tereyağı", "Limon", "Pul biber"],
+    description: "Yumurta ve yoğurt terbiyeli, kuzu etli geleneksel düğün çorbası.",
+    imageEmoji: "🥣"
+  },
+  "Tavuk Suyu Çorbası": {
+    id: "tavuk-suyu-corbasi",
+    name: "Tavuk Suyu Çorbası",
+    category: "side",
+    calories: 110,
+    protein: 8,
+    carbs: 10,
+    fat: 4,
+    ingredients: ["Tavuk eti", "Tel şehriye", "Havuç", "Limon", "Maydanoz", "Tuz"],
+    description: "Limon sıkılarak içilen, bağışıklık dostu nefis tavuk suyu çorba.",
+    imageEmoji: "🥣"
+  },
+  "Ezogelin Çorbası": {
+    id: "ezogelin-corbasi",
+    name: "Ezogelin Çorbası",
+    category: "side",
+    calories: 120,
+    protein: 5,
+    carbs: 18,
+    fat: 3,
+    ingredients: ["Kırmızı mercimek", "Pirinç", "Bulgur", "Nane", "Tereyağı", "Pul biber", "Salça"],
+    description: "Bol nane ve pul biberle tatlandırılmış besleyici bakliyat çorbası.",
+    imageEmoji: "🥣"
+  },
+  "Şehriye Çorbası": {
+    id: "sehriye-corbasi",
+    name: "Şehriye Çorbası",
+    category: "side",
+    calories: 95,
+    protein: 3,
+    carbs: 15,
+    fat: 2,
+    ingredients: ["Arpa şehriye", "Domates sosu", "Tavuk suyu", "Maydanoz", "Zeytinyağı"],
+    description: "Hafif ve lezzetli, taze domates sosuyla pişirilmiş şehriye çorbası.",
+    imageEmoji: "🥣"
+  },
+  "Domates Çorbası": {
+    id: "domates-corbasi",
+    name: "Domates Çorbası",
+    category: "side",
+    calories: 90,
+    protein: 2,
+    carbs: 12,
+    fat: 3,
+    ingredients: ["Domates", "Un", "Süt", "Kaşar rendesi", "Tereyağı", "Karabiber"],
+    description: "Fırınlanmış domateslerden hazırlanan, sütlü ve kaşarlı enfes çorba.",
+    imageEmoji: "🥣"
+  },
+  "Yayla Çorbası": {
+    id: "yayla-corbasi",
+    name: "Yayla Çorbası",
+    category: "side",
+    calories: 115,
+    protein: 4,
+    carbs: 16,
+    fat: 4,
+    ingredients: ["Yoğurt", "Pirinç", "Yumurta", "Nane", "Tereyağı", "Un"],
+    description: "Nane soslu kızgın tereyağı ile servis edilen ferahlatıcı yayla çorbası.",
+    imageEmoji: "🥣"
+  },
+  "Mercimek Çorbası": {
+    id: "mercimek-corbasi",
+    name: "Mercimek Çorbası",
+    category: "side",
+    calories: 120,
+    protein: 6,
+    carbs: 18,
+    fat: 3,
+    ingredients: ["Sarı mercimek", "Soğan", "Patates", "Havuç", "Tereyağı", "Kimyon"],
+    description: "Süzme mercimekten hazırlanan, kıtır ekmekli geleneksel lezzet.",
+    imageEmoji: "🥣"
+  },
+  "Soğuk Çorba": {
+    id: "soguk-corba",
+    name: "Soğuk Çorba",
+    category: "side",
+    calories: 85,
+    protein: 4,
+    carbs: 10,
+    fat: 2,
+    ingredients: ["Yoğurt", "Aşurelik buğday", "Nohut", "Kuru nane", "Zeytinyağı", "Salatalık"],
+    description: "Yaz günlerinde içinizi serinletecek buğdaylı ve nohutlu soğuk çorba.",
+    imageEmoji: "🥣"
+  },
+
   // ANA YEMEKLER
-  "Taze Fasulye": {
-    id: "taze-fasulye",
-    name: "Taze Fasulye",
+  "Etli Nohut": {
+    id: "etli-nohut",
+    name: "Etli Nohut",
+    category: "main",
+    calories: 260,
+    protein: 16,
+    carbs: 24,
+    fat: 10,
+    ingredients: ["Nohut", "Dana eti", "Soğan", "Salça", "Tereyağı", "Karabiber"],
+    description: "Geleneksel usulde pişmiş, protein zengini etli nohut yemeği.",
+    imageEmoji: "🍲"
+  },
+  "İzmir Köfte": {
+    id: "izmir-kofte",
+    name: "İzmir Köfte",
+    category: "main",
+    calories: 320,
+    protein: 22,
+    carbs: 18,
+    fat: 16,
+    ingredients: ["Dana kıyma", "Patates", "Domates sosu", "Biber", "Sarımsak", "Kekik"],
+    description: "Fırınlanmış patates ve sulu köftelerin domates soslu mükemmel uyumu.",
+    imageEmoji: "🍛"
+  },
+  "Et Döner Lavaş Cips": {
+    id: "et-doner-lavas-cips",
+    name: "Et Döner Lavaş Cips",
+    category: "main",
+    calories: 640,
+    protein: 42,
+    carbs: 52,
+    fat: 30,
+    ingredients: ["Yaprak et döner", "Lavaş", "Patates cipsi", "Turşu", "Közlenmiş domates"],
+    description: "Geleneksel terbiyeli dana yaprak döner, tırnak pide veya lavaş ile enfes bir sunum.",
+    imageEmoji: "🌯"
+  },
+  "Etli Kuru Fasülye": {
+    id: "etli-kuru-fasulye",
+    name: "Etli Kuru Fasülye",
+    category: "main",
+    calories: 280,
+    protein: 18,
+    carbs: 30,
+    fat: 12,
+    ingredients: ["Kuru fasulye", "Kuşbaşı dana eti", "Soğan", "Salça", "Tereyağı", "Biber"],
+    description: "Geleneksel tereyağlı ve dana etli kuru fasulye yemeği.",
+    imageEmoji: "🍲"
+  },
+  "Dana Rosto + Püre": {
+    id: "dana-rosto-pure",
+    name: "Dana Rosto + Püre",
+    category: "main",
+    calories: 440,
+    protein: 34,
+    carbs: 18,
+    fat: 26,
+    ingredients: ["Dana kontrfile dilimleri", "Patates püresi", "Gravy sos", "Süt", "Tereyağı"],
+    description: "Nefis fırınlanmış dana rosto dilimleri altında yumuşacık patates püresi ile.",
+    imageEmoji: "🥩"
+  },
+  "Karışık Izgara / Lavaş / Patate": {
+    id: "karisik-izgara-lavas-patate",
+    name: "Karışık Izgara / Lavaş / Patate",
+    category: "main",
+    calories: 540,
+    protein: 40,
+    carbs: 24,
+    fat: 32,
+    ingredients: ["Izgara köfte", "Tavuk külbastı", "Lavaş", "Patates kızartması", "Köz sebzeler"],
+    description: "Izgara köfte ve marine tavuk külbastı çeşitleri, lavaş ve çıtır patatesler eşliğinde.",
+    imageEmoji: "🍢"
+  },
+  "Tavuk Döner - Cips - Lavaş": {
+    id: "tavuk-doner-cips-lavas",
+    name: "Tavuk Döner - Cips - Lavaş",
+    category: "main",
+    calories: 580,
+    protein: 38,
+    carbs: 48,
+    fat: 26,
+    ingredients: ["Tavuk döner eti", "Lavaş", "Patates kızartması", "Turşu"],
+    description: "Sıcak lavaş arasında marine edilmiş enfes tavuk döner, yanında çıtır çıtır patates cipsi ile.",
+    imageEmoji: "🌯"
+  },
+  "Taze Fasülye": {
+    id: "taze-fasulyee",
+    name: "Taze Fasülye",
     category: "main",
     calories: 180,
     protein: 4,
@@ -20,209 +202,65 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Zeytinyağı ile yavaş pişen, hafif ve lif zengini taze yeşil fasulye yemeği.",
     imageEmoji: "🥗"
   },
-  "Orman Kebabı": {
-    id: "orman-kebabi",
-    name: "Orman Kebabı",
-    category: "main",
-    calories: 360,
-    protein: 26,
-    carbs: 12,
-    fat: 24,
-    ingredients: ["Kuşbaşı dana eti", "Patates", "Havuç", "Bezelye", "Arpa soğan", "Kekik", "Tereyağı"],
-    description: "Lokum gibi pişmiş dana eti ile taze sebzelerin aromatik buluşması.",
-    imageEmoji: "🍲"
-  },
-  "Biber Dolması": {
-    id: "biber-dolmasi",
-    name: "Biber Dolması",
-    category: "main",
-    calories: 280,
-    protein: 10,
-    carbs: 32,
-    fat: 14,
-    ingredients: ["Dolmalık biber", "Kıyma", "Pirinç", "Soğan", "Nane", "Salça", "Maydanoz"],
-    description: "Baharatlı kıymalı harç ile hazırlanan geleneksel ekşili dolma severlerin tercihi.",
-    imageEmoji: "🫑"
-  },
-  "Dana Rosto": {
-    id: "dana-rosto",
-    name: "Dana Rosto",
-    category: "main",
-    calories: 420,
-    protein: 34,
-    carbs: 8,
-    fat: 28,
-    ingredients: ["Dana kontrfile dilimleri", "Et sosu / Gravy", "Defne yaprağı", "Sarımsak", "Karabiber"],
-    description: "İnce dilimlenmiş dana etinin fırınlanıp özel sosu ile harmanlanmasıyla yapılan zengin protein kaynağı.",
-    imageEmoji: "🥩"
-  },
-  "Tavuk Döner-Cips-Lavaş": {
-    id: "tavuk-doner-cips-lavas",
-    name: "Tavuk Döner, Cips & Lavaş",
-    category: "main",
-    calories: 580,
-    protein: 38,
-    carbs: 48,
-    fat: 26,
-    ingredients: ["Tavuk döner eti", "Lavaş", "Patates kızartması", "Turşu", "Özel baharat sosu"],
-    description: "Sıcak lavaş arasında marine edilmiş enfes tavuk döner, yanında çıtır çıtır patates cipsi ile.",
-    imageEmoji: "🌯"
-  },
-  "Etli Patates": {
-    id: "etli-patates",
-    name: "Etli Patates",
-    category: "main",
-    calories: 320,
-    protein: 20,
-    carbs: 22,
-    fat: 18,
-    ingredients: ["Patates", "Dana eti", "Soğan", "Salça", "Sıcak su", "Karabiber"],
-    description: "Ev sıcaklığında, sulu sulu pişmiş etli ve patatesli klasik tencere yemeği.",
-    imageEmoji: "🥔"
-  },
-  "Fırın Tavuk (Baget)": {
-    id: "firin-tavuk-baget",
-    name: "Fırın Tavuk (Baget)",
-    category: "main",
-    calories: 340,
-    protein: 28,
-    carbs: 4,
-    fat: 24,
-    ingredients: ["Tavuk baget", "Biber salçası sosu", "Kekik", "Sarımsak marinasyonu", "Zeytinyağı"],
-    description: "Dışı çıtır, içi yumuşacık, fırın tepsisinde nar gibi kızarmış marine tavuk baget.",
-    imageEmoji: "🍗"
-  },
-  "Saç Kavurma": {
-    id: "sac-kavurma",
-    name: "Saç Kavurma",
-    category: "main",
-    calories: 450,
-    protein: 32,
-    carbs: 6,
-    fat: 34,
-    ingredients: ["Kuşbaşı kuzu/dana eti", "Yeşil biber", "Domates", "Sarımsak", "Kuyruk yağı / Tereyağı", "Pul biber"],
-    description: "İnce döküm saç üzerinde yüksek ateşte sebzelerle sotelenmiş nefis kavurma.",
-    imageEmoji: "🍳"
-  },
-  "Karnıyarık": {
-    id: "karniyarik",
-    name: "Karnıyarık",
-    category: "main",
-    calories: 270,
-    protein: 14,
-    carbs: 14,
-    fat: 19,
-    ingredients: ["Patlıcan", "Kıyma", "Domates", "Biber", "Sarımsak", "Karabiber", "Maydanoz"],
-    description: "Fırınlanmış patlıcanların ortasında sulu kıymalı ve domatesli harika iç harç.",
-    imageEmoji: "🍆"
-  },
-  "Karışık Izgara": {
-    id: "karisik-izgara",
-    name: "Karışık Izgara",
-    category: "main",
-    calories: 520,
-    protein: 42,
-    carbs: 5,
-    fat: 38,
-    ingredients: ["Köfte", "Tavuk külbastı", "Kuzu pirzola", "Közlenmiş biber/domates", "Kimyon"],
-    description: "Köz ateşinde pişmiş köfte ve tavuk çeşitlerinin en lezzetli karışımı.",
-    imageEmoji: "🍢"
-  },
-  "Paşa Kebabı": {
-    id: "pasa-kebabi",
-    name: "Paşa Kebabı",
-    category: "main",
-    calories: 390,
-    protein: 28,
-    carbs: 10,
-    fat: 26,
-    ingredients: ["Dana eti", "Mantar", "Arpa soğan", "Kaşar peyniri", "Domates sosu"],
-    description: "Mantar ve dana etinin kaşarla fırınlanan, saray mutfağı kökenli enfes kebap türü.",
-    imageEmoji: "🍲"
-  },
-  "Mantı": {
-    id: "manti",
-    name: "Mantı",
-    category: "main",
-    calories: 410,
-    protein: 15,
-    carbs: 58,
-    fat: 12,
-    ingredients: ["Mantı hamuru", "Sarımsaklı yoğurt", "Baharatlı tereyağı sosu", "Sumak", "Kuru nane"],
-    description: "Minik bohçalar halinde bükülmüş, üzeri bol sarımsaklı yoğurt ve kızgın tereyağı ile taçlanmış Kayseri mantısı.",
-    imageEmoji: "🥟"
-  },
-  "Pide": {
-    id: "pide",
-    name: "Pide",
-    category: "main",
-    calories: 480,
-    protein: 22,
-    carbs: 64,
-    fat: 16,
-    ingredients: ["Pide hamuru", "Kaşar peyniri", "Kıyma veya kuşbaşı", "Biber", "Domates"],
-    description: "Taş fırında pişen, çıtır kenarlı, bol malzemeli efsanevi Karadeniz/Ege pidesi.",
-    imageEmoji: "🍕"
-  },
-  "Tavuk Fajita": {
-    id: "tavuk-fajita",
-    name: "Tavuk Fajita",
-    category: "main",
-    calories: 420,
-    protein: 32,
-    carbs: 24,
-    fat: 19,
-    ingredients: ["Jülyen tavuk", "Renkli dolmalık biberler", "Kırmızı soğan", "Fajita baharatı", "Zeytinyağı"],
-    description: "Meksika esintili, döküm tavada cızırdayarak pişen baharatlı ve renkli sebzeli jülyen tavuk.",
-    imageEmoji: "🫕"
-  },
-  "Çiftlik Kebabı": {
-    id: "ciftlik-kebabi",
-    name: "Çiftlik Kebabı",
-    category: "main",
-    calories: 340,
-    protein: 24,
-    carbs: 18,
-    fat: 20,
-    ingredients: ["Kuşbaşı dana eti", "Bezelye", "Patates", "Domates", "Dereotu", "Arpa soğan"],
-    description: "Sebzelerin ve dana etinin hafif salçalı sos ile güveç tenceresinde ağır ağır demlenmesi.",
-    imageEmoji: "🍲"
-  },
-  "Tavuk Sote": {
-    id: "tavuk-sote",
-    name: "Tavuk Sote",
+  "Karışık Kızartma + Sos": {
+    id: "karisik-kizartma-sos",
+    name: "Karışık Kızartma + Sos",
     category: "main",
     calories: 290,
-    protein: 26,
-    carbs: 8,
-    fat: 16,
-    ingredients: ["Kuşbaşı tavuk göğsü", "Yeşil biber", "Kırmızı biber", "Domates", "Sarımsak", "Kekik"],
-    description: "Tavuk etlerinin taze baharatlar eşliğinde wok tavada hızlıca sotelenmiş hali.",
-    imageEmoji: "🥘"
+    protein: 4,
+    carbs: 28,
+    fat: 18,
+    ingredients: ["Patlıcan", "Patates", "Biber", "Sarımsaklı domates sosu", "Süzme yoğurt"],
+    description: "Yaz sebzelerinin çıtır kızartılması, üzeri sarımsaklı domates soslu lezzet.",
+    imageEmoji: "🍆"
   },
-  "Tas Kebabı": {
-    id: "tas-kebabi",
-    name: "Tas Kebabı",
+  "Misket Köfte": {
+    id: "misket-kofte",
+    name: "Misket Köfte",
     category: "main",
-    calories: 380,
-    protein: 30,
-    carbs: 8,
+    calories: 310,
+    protein: 20,
+    carbs: 12,
+    fat: 22,
+    ingredients: ["Dana kıyma", "Domates sosu", "Bezelye", "Havuç", "Baharatlar"],
+    description: "Fırınlanmış soslu misket köftelerin sebzelerle renkli sote buluşması.",
+    imageEmoji: "🧆"
+  },
+  "Fırında Tavuk But": {
+    id: "firinda-tavuk-but",
+    name: "Fırında Tavuk But",
+    category: "main",
+    calories: 350,
+    protein: 28,
+    carbs: 2,
     fat: 26,
-    ingredients: ["Dana eti (lokum)", "Arpa soğan", "Sarımsak", "Tereyağı", "Karabiber", "Yenibahar"],
-    description: "Kendi suyunda demlenerek pişen, geleneksel aromatik sosa sahip meşhur bir Türk kebabı.",
-    imageEmoji: "🍛"
+    ingredients: ["Tavuk but", "Fırın baharatları", "Salçalı sos", "Zeytinyağı"],
+    description: "Fırında nar gibi kızarmış sulu ve lezzetli marine tavuk but yemeği.",
+    imageEmoji: "🍗"
   },
-  "Beşamel Soslu Tavuk": {
-    id: "besamel-soslu-tavuk",
-    name: "Beşamel Soslu Tavuk",
+  "Zeyt. Taze Fasülye": {
+    id: "zeyt-taze-fasulyee",
+    name: "Zeyt. Taze Fasülye",
     category: "main",
-    calories: 460,
-    protein: 34,
-    carbs: 16,
-    fat: 29,
-    ingredients: ["Tavuk eti", "Un", "Süt", "Kaşar peyniri", "Muskat cevizi", "Tereyağı"],
-    description: "Sotelenmiş tavukların üzerine ipeksi beşamel sos ve eriyen kaşar peyniri fırınlanması.",
-    imageEmoji: "🍲"
+    calories: 160,
+    protein: 3,
+    carbs: 14,
+    fat: 10,
+    ingredients: ["Taze fasulye", "Zeytinyağı", "Soğan", "Domates", "Sarımsak"],
+    description: "Hakiki sızma zeytinyağı ile demlendirilerek pişirilmiş soğuk taze fasulye yemeği.",
+    imageEmoji: "🥗"
+  },
+  "Karışık Izgara / Lavaş": {
+    id: "karisik-izgara-lavas",
+    name: "Karışık Izgara / Lavaş",
+    category: "main",
+    calories: 510,
+    protein: 38,
+    carbs: 15,
+    fat: 30,
+    ingredients: ["Izgara köfte", "Tavuk", "Lavaş", "Köz biber"],
+    description: "Kömür ateşinde pişmiş köfte ve tavuk çeşitlerinin sıcak lavaş ile sunumu.",
+    imageEmoji: "🍢"
   },
   "İslim Kebabı": {
     id: "islim-kebabi",
@@ -236,32 +274,80 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Kürdan kebabı olarak da bilinen, köftelerin patlıcan dilimlerine sarılarak domatesle süslendiği fırın kebabı.",
     imageEmoji: "🍆"
   },
-  "Et Döner-Cips-Lavaş": {
-    id: "et-doner-cips-lavas",
-    name: "Et Döner, Cips & Lavaş",
+  "Paşa Kebabı": {
+    id: "pasa-kebabi",
+    name: "Paşa Kebabı",
     category: "main",
-    calories: 640,
-    protein: 42,
-    carbs: 52,
-    fat: 30,
-    ingredients: ["Yaprak et döner", "Lavaş", "Patates cipsi", "Turşu", "Közlenmiş domates"],
-    description: "Geleneksel terbiyeli dana yaprak döner, tırnak pide veya lavaş ile enfes bir sunum.",
-    imageEmoji: "🌯"
+    calories: 390,
+    protein: 28,
+    carbs: 10,
+    fat: 26,
+    ingredients: ["Dana eti", "Mantar", "Arpa soğan", "Kaşar peyniri", "Domates sosu"],
+    description: "Mantar and dana etinin kaşarla fırınlanan, saray mutfağı kökenli enfes kebap türü.",
+    imageEmoji: "🍲"
   },
-  "Tavuk Şiş-Cips-Lavaş": {
-    id: "tavuk-sis-cips-lavas",
-    name: "Tavuk Şiş, Cips & Lavaş",
+  "Tas Kebabı": {
+    id: "tas-kebabi",
+    name: "Tas Kebabı",
     category: "main",
-    calories: 510,
-    protein: 35,
-    carbs: 45,
-    fat: 22,
-    ingredients: ["Marine tavuk göğsü", "Çıtır cips", "Lavaş", "Köz biber", "Sumaklı soğan"],
-    description: "Şişlerde kurutulmadan sulu bırakılarak közlenmiş yoğurt marinasyonlu özel tavuk şiş.",
-    imageEmoji: "🍢"
+    calories: 380,
+    protein: 30,
+    carbs: 8,
+    fat: 26,
+    ingredients: ["Dana eti (lokum)", "Arpa soğan", "Sarımsak", "Tereyağı", "Karabiber", "Yenibahar"],
+    description: "Kendi suyunda demlenerek pişen, geleneksel aromatik sosa sahip meşhur bir Türk kebabı.",
+    imageEmoji: "🍛"
+  },
+  "Mantı": {
+    id: "manti",
+    name: "Mantı",
+    category: "main",
+    calories: 410,
+    protein: 15,
+    carbs: 58,
+    fat: 12,
+    ingredients: ["Mantı hamuru", "Sarımsaklı yoğurt", "Baharatlı tereyağı sosu", "Sumak", "Kuru nane"],
+    description: "Minik bohçalar halinde bükülmüş, üzeri bol sarımsaklı yoğurt ve kızgın tereyağı ile taçlanmış Kayseri mantısı.",
+    imageEmoji: "🥟"
+  },
+  "Karnıyarık": {
+    id: "karniyarik",
+    name: "Karnıyarık",
+    category: "main",
+    calories: 270,
+    protein: 14,
+    carbs: 14,
+    fat: 19,
+    ingredients: ["Patlıcan", "Kıyma", "Domates", "Biber", "Sarımsak", "Karabiber", "Maydanoz"],
+    description: "Fırınlanmış patlıcanların ortasında sulu kıymalı ve domatesli harika iç harç.",
+    imageEmoji: "🍆"
+  },
+  "Beşamel Soslu Tavuk": {
+    id: "besamel-soslu-tavuk",
+    name: "Beşamel Soslu Tavuk",
+    category: "main",
+    calories: 460,
+    protein: 34,
+    carbs: 16,
+    fat: 29,
+    ingredients: ["Tavuk eti", "Un", "Süt", "Kaşar peyniri", "Muskat cevizi", "Tereyağı"],
+    description: "Sotelenmiş tavukların üzerine ipeksi beşamel sos ve eriyen kaşar peyniri fırınlanması.",
+    imageEmoji: "🍲"
   },
 
   // YAN YEMEKLER
+  "Pirinç Pilavı": {
+    id: "pirinc-pilavi",
+    name: "Pirinç Pilavı",
+    category: "side",
+    calories: 210,
+    protein: 3,
+    carbs: 42,
+    fat: 4,
+    ingredients: ["Baldo pirinç", "Şehriye", "Tereyağı", "Tuz"],
+    description: "Tane tane dökülen tereyağlı geleneksel pirinç pilavı.",
+    imageEmoji: "🍚"
+  },
   "Pilav": {
     id: "pilav",
     name: "Pilav",
@@ -286,139 +372,29 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Düşük glisemik indeksli, domatesli ve biberli nefis lif kaynağı bulgur pilavı.",
     imageEmoji: "🌾"
   },
-  "Su Böreği": {
-    id: "su-boregi",
-    name: "Su Böreği",
+  "Sebzeli Bulgur Pilavı": {
+    id: "sebzeli-bulgur-pilavi",
+    name: "Sebzeli Bulgur Pilavı",
     category: "side",
-    calories: 320,
-    protein: 11,
-    carbs: 38,
-    fat: 15,
-    ingredients: ["Yumurta", "Un", "Ezine peyniri", "Maydanoz", "Tereyağı katları"],
-    description: "İncecik katları haşlanıp peynirle fırınlanan geleneksel yumuşak börek bayramı.",
-    imageEmoji: "🥠"
-  },
-  "Makarna": {
-    id: "makarna",
-    name: "Makarna",
-    category: "side",
-    calories: 210,
-    protein: 6,
-    carbs: 40,
-    fat: 3,
-    ingredients: ["Durum buğdayı makarna", "Hafif domates sosu / tereyağı", "Zeytinyağı"],
-    description: "Sosuyla hafifçe harmanlanmış, doyurucu yan lezzet klasiği.",
-    imageEmoji: "🍝"
-  },
-  "Keşkek": {
-    id: "keskek",
-    name: "Keşkek",
-    category: "side",
-    calories: 290,
-    protein: 12,
-    carbs: 36,
-    fat: 10,
-    ingredients: ["Aşurelik buğday", "Tide edilmiş tavuk/et", "Tereyağı", "Kırmızı toz biber"],
-    description: "Kazanlarda dövülerek sakız kıvamına getirilen, UNESCO miras listesindeki geleneksel buğday yemeği.",
-    imageEmoji: "🍲"
-  },
-  "Spagetti": {
-    id: "spagetti",
-    name: "Spagetti",
-    category: "side",
-    calories: 230,
-    protein: 7,
-    carbs: 44,
-    fat: 4,
-    ingredients: ["Spagetti", "Kekikli domates sosu", "Zeytinyağı"],
-    description: "Kekik kokulu domates sosu eşliğinde ince uzun spagetti keyfi.",
-    imageEmoji: "🍝"
-  },
-
-  // SALATA & MEZELER
-  "Cacık": {
-    id: "cacik",
-    name: "Cacık",
-    category: "salad",
-    calories: 80,
-    protein: 4,
-    carbs: 5,
-    fat: 5,
-    ingredients: ["Süzme yoğurt", "Salatalık", "Sarımsak", "Kuru nane", "Zeytinyağı sızma"],
-    description: "Nane ve zeytinyağı dokunuşlu, ferahlatıcı soğuk sarımsaklı yoğurt.",
-    imageEmoji: "🥒"
-  },
-  "Mor Lahana Salatası": {
-    id: "mor-lahana-salatasi",
-    name: "Mor Lahana Salatası",
-    category: "salad",
-    calories: 65,
-    protein: 1,
-    carbs: 8,
-    fat: 3,
-    ingredients: ["Kırmızı lahana", "Limon suyu", "Zeytinyağı", "Elma sirkesi"],
-    description: "Kıtır kıtır kırmızı lahananın limon ve sirkeyle marine edilmiş hali.",
-    imageEmoji: "🥗"
-  },
-  "Karışık Salata": {
-    id: "karisik-salata",
-    name: "Karışık Salata",
-    category: "salad",
-    calories: 70,
-    protein: 2,
-    carbs: 6,
-    fat: 5,
-    ingredients: ["Marul", "Roka", "Havuç", "Domates", "Soslu zeytinyağı ve limon"],
-    description: "Mevsim yeşilliklerinden taze sıkılmış limon soslu zengin bir karışım.",
-    imageEmoji: "🥗"
-  },
-  "Kabak Yoğurtlusu": {
-    id: "kabak-yogurtlusu",
-    name: "Kabak Yoğurtlusu",
-    category: "salad",
-    calories: 110,
+    calories: 170,
     protein: 5,
-    carbs: 8,
-    fat: 7,
-    ingredients: ["Rendelenmiş kabak", "Süzme yoğurt", "Ceviz", "Dereotu", "Sarımsak"],
-    description: "Sotelenmiş hafif kabak şeritlerinin ceviz, dereotu ve sarımsaklı süzme yoğurtla kaplanması.",
-    imageEmoji: "🥣"
-  },
-  "Çoban Salata": {
-    id: "coban-salata",
-    name: "Çoban Salata",
-    category: "salad",
-    calories: 60,
-    protein: 1,
-    carbs: 7,
+    carbs: 33,
     fat: 3,
-    ingredients: ["Domates", "Salatalık", "Yeşil biber", "Kuru soğan", "Maydanoz", "Limon sosu"],
-    description: "Küp küp doğranmış geleneksel Türk kaşık salatası klasiği.",
-    imageEmoji: "🥗"
+    ingredients: ["Bulgur", "Biber", "Havuç", "Mısır", "Soğan", "Tereyağı"],
+    description: "Rengarenk sebzelerle zenginleştirilmiş besleyici bulgur pilavı.",
+    imageEmoji: "🌾"
   },
-  "Gavurdağı Salatası": {
-    id: "gavurdagi-salata",
-    name: "Gavurdağı Salatası",
-    category: "salad",
-    calories: 140,
-    protein: 3,
-    carbs: 10,
+  "Gül Böreği": {
+    id: "gul-boregi",
+    name: "Gül Böreği",
+    category: "side",
+    calories: 260,
+    protein: 7,
+    carbs: 34,
     fat: 11,
-    ingredients: ["Domates", "Ceviz", "Nar ekşisi", "Kuru soğan", "Sumak", "Zeytinyağı"],
-    description: "Bol ceviz içi ve kaliteli hakiki nar ekşisiyle tatlandırılmış meşhur Antep salatası.",
-    imageEmoji: "🥗"
-  },
-  "Köz Biber Yoğurtlu": {
-    id: "koz-biber-yogurtlu",
-    name: "Köz Biber Yoğurtlu",
-    category: "salad",
-    calories: 95,
-    protein: 4,
-    carbs: 6,
-    fat: 6,
-    ingredients: ["Közlenmiş kırmızı kapya biber", "Sarımsaklı süzme yoğurt", "Dereotu"],
-    description: "Fırında közlenip kabukları soyulmuş tatlı kırmızı biberlerin kremamsı yoğurtla şöleni.",
-    imageEmoji: "🌶️"
+    ingredients: ["Yufka", "Ispanak veya peynir", "Yumurta sarısı", "Tereyağı"],
+    description: "Dışı çıtır çıtır içi bol harçlı geleneksel el açımı gül böreği.",
+    imageEmoji: "🥠"
   },
   "Patates Salatası": {
     id: "patates-salatasi",
@@ -432,53 +408,31 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Taze yeşillikler ve ekşi limon sosuyla harmanlanmış ılık haşlanmış patates.",
     imageEmoji: "🥗"
   },
-  "Biber-Patlıcan Yoğurtlu": {
-    id: "biber-patlican-yogurtlu",
-    name: "Biber-Patlıcan Yoğurtlu",
-    category: "salad",
-    calories: 150,
-    protein: 4,
-    carbs: 12,
-    fat: 10,
-    ingredients: ["Kızartılmış patlıcan & biber", "Sarımsaklı yoğurt", "Domates sosu (opsiyonel)"],
-    description: "Karışık kızartılmış taze sebzelerin yoğurtla dengelenmiş müthiş lezzeti.",
-    imageEmoji: "🍆"
-  },
-  "Mevsim Salata": {
-    id: "mevsim-salata",
-    name: "Mevsim Salata",
-    category: "salad",
-    calories: 55,
-    protein: 1,
-    carbs: 6,
+  "Makarna": {
+    id: "makarna",
+    name: "Makarna",
+    category: "side",
+    calories: 210,
+    protein: 6,
+    carbs: 40,
     fat: 3,
-    ingredients: ["Göbek marul", "Kırmızı lahana şeritleri", "Havuç rendesi", "Limon", "Zeytinyağı"],
-    description: "Taptaze mevsimlik kütür sebzelerin renk harmonisi ve sızma zeytinyağı.",
-    imageEmoji: "🥗"
+    ingredients: ["Durum buğdayı makarna", "Hafif domates sosu / tereyağı", "Zeytinyağı"],
+    description: "Sosuyla hafifçe harmanlanmış, doyurucu yan lezzet klasiği.",
+    imageEmoji: "🍝"
   },
-  "Mor Lahana Turşusu": {
-    id: "mor-lahana-tursusu",
-    name: "Mor Lahana Turşusu",
+
+  // SALATA & MEZELER
+  "Havuç Tarator": {
+    id: "havuc-tarator",
+    name: "Havuç Tarator",
     category: "salad",
-    calories: 40,
-    protein: 1,
-    carbs: 6,
-    fat: 1,
-    ingredients: ["Kırmızı lahana", "Sirke", "Kaya tuzu", "Sarımsak", "Limon tuzu"],
-    description: "Probiyotik deposu, fermante edilmiş ekşi ve asidik kıtır mor lahana turşusu.",
-    imageEmoji: "🧪"
-  },
-  "Yoğurt": {
-    id: "yogurt",
-    name: "Yoğurt",
-    category: "salad",
-    calories: 90,
-    protein: 5,
-    carbs: 6,
-    fat: 5,
-    ingredients: ["Ev tipi inek sütü mayalı yoğurt"],
-    description: "Yemeklerin yanında sindirimi destekleyen, kalsiyum deposu öz ev yapımı yoğurt.",
-    imageEmoji: "🥛"
+    calories: 120,
+    protein: 3,
+    carbs: 8,
+    fat: 9,
+    ingredients: ["Havuç", "Süzme yoğurt", "Ceviz", "Zeytinyağı", "Sarımsak"],
+    description: "Sotelenmiş tatlı havuç rendesinin sarımsaklı süzme yoğurt ve cevizle nefis harmanı.",
+    imageEmoji: "🥕"
   },
   "Salata": {
     id: "salata",
@@ -492,43 +446,115 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Taze ve hafif yeşilliklerden oluşan ferah başlangıç salatası.",
     imageEmoji: "🥗"
   },
-
-  // TATLI, MEYVE VE İÇECEKLER
-  "Ayran": {
-    id: "ayran",
-    name: "Ayran",
-    category: "beverage",
-    calories: 75,
+  "Cacık": {
+    id: "cacik",
+    name: "Cacık",
+    category: "salad",
+    calories: 80,
     protein: 4,
-    carbs: 4,
-    fat: 4,
-    ingredients: ["Yoğurt", "Su", "Tuz"],
-    description: "Milli tuzlu ferahlık kaynağı, sindirim dostu probiyotik içecek.",
+    carbs: 5,
+    fat: 5,
+    ingredients: ["Süzme yoğurt", "Salatalık", "Sarımsak", "Kuru nane", "Zeytinyağı sızma"],
+    description: "Nane ve zeytinyağı dokunuşlu, ferahlatıcı soğuk sarımsaklı yoğurt.",
+    imageEmoji: "🥒"
+  },
+  "Yoğurt": {
+    id: "yogurt",
+    name: "Yoğurt",
+    category: "salad",
+    calories: 90,
+    protein: 5,
+    carbs: 6,
+    fat: 5,
+    ingredients: ["Ev tipi inek sütü mayalı yoğurt"],
+    description: "Yemeklerin yanında sindirimi destekleyen, kalsiyum deposu öz ev yapımı yoğurt.",
     imageEmoji: "🥛"
   },
-  "Kek": {
-    id: "kek",
-    name: "Kek",
-    category: "dessert",
+  "Sütlaç": {
+    id: "sutlac",
+    name: "Sütlaç",
+    category: "salad",
     calories: 220,
-    protein: 4,
-    carbs: 32,
-    fat: 9,
-    ingredients: ["Kakao / Vanilya", "Un", "Yumurta", "Seker", "Sıvı yağ"],
-    description: "Hafif nemli yapıda, çay saatlerinin vazgeçilmezi sade veya kakaolu ev keki.",
-    imageEmoji: "🍰"
+    protein: 6,
+    carbs: 40,
+    fat: 4,
+    ingredients: ["Süt", "Pirinç", "Şeker", "Nişasta", "Vanilya", "Tarçın"],
+    description: "Fırınlanarak üzeri kızarmış geleneksel sütlü tatlı.",
+    imageEmoji: "🥣"
   },
-  "Erik": {
-    id: "erik",
-    name: "Erik",
+  "Haydari": {
+    id: "haydari",
+    name: "Haydari",
+    category: "salad",
+    calories: 95,
+    protein: 4,
+    carbs: 5,
+    fat: 7,
+    ingredients: ["Süzme yoğurt", "Dereotu", "Nane", "Sarımsak", "Beyaz peynir", "Zeytinyağı"],
+    description: "Dereotu ve kuru nane aromalı, yoğun süzme yoğurt mezesi.",
+    imageEmoji: "🥣"
+  },
+  "Çiğ Köfte": {
+    id: "cig-kofte",
+    name: "Çiğ Köfte",
+    category: "salad",
+    calories: 125,
+    protein: 3,
+    carbs: 20,
+    fat: 4,
+    ingredients: ["Esmer bulgur", "İsot", "Nar ekşisi", "Ceviz", "Sarımsak"],
+    description: "Etsiz hazırlanan, acılı ve bol ekşili geleneksel çiğ köfte.",
+    imageEmoji: "🧆"
+  },
+  "Magnolia": {
+    id: "magnolia",
+    name: "Magnolia",
+    category: "salad",
+    calories: 280,
+    protein: 4,
+    carbs: 44,
+    fat: 10,
+    ingredients: ["Süt", "Bebek bisküvisi", "Muz", "Çilek", "Krema", "Nişasta"],
+    description: "Muzlu ve çilekli pürüzsüz kremalı hafif bisküvili kap tatlısı.",
+    imageEmoji: "🍌"
+  },
+  "Köz Biber Yoğurtlusu": {
+    id: "koz-biber-yogurtlusu",
+    name: "Köz Biber Yoğurtlusu",
+    category: "salad",
+    calories: 90,
+    protein: 3,
+    carbs: 6,
+    fat: 6,
+    ingredients: ["Kırmızı kapya biber", "Yoğurt", "Sarımsak", "Zeytinyağı", "Dereotu"],
+    description: "Közlenmiş tatlı kırmızı biberlerin sarımsaklı yoğurtla ferahlatıcı sunumu.",
+    imageEmoji: "🌶️"
+  },
+
+  // TATLI, MEYVE VE İÇECEKLER
+  "Kavun": {
+    id: "kavun",
+    name: "Kavun",
     category: "dessert",
     calories: 45,
     protein: 1,
     carbs: 11,
     fat: 0,
-    ingredients: ["Taze can erik"],
-    description: "Yeşil ve kütür kütür tuzlamalık ekşi can eriği.",
-    imageEmoji: "🍏"
+    ingredients: ["Taze kavun dilimleri"],
+    description: "Buz gibi soğuk, sulu ve tatlı yaz kavunu.",
+    imageEmoji: "🍈"
+  },
+  "Kiraz": {
+    id: "kiraz",
+    name: "Kiraz",
+    category: "dessert",
+    calories: 60,
+    protein: 1,
+    carbs: 14,
+    fat: 0,
+    ingredients: ["Taze napolyon kirazı"],
+    description: "Sulu ve kıpkırmızı tatlı kiraz taneleri.",
+    imageEmoji: "🍒"
   },
   "İçecek": {
     id: "icecek",
@@ -542,17 +568,29 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Yemekleri ferahlatıcı, gazlı veya gazsız tatlı meşrubat.",
     imageEmoji: "🥤"
   },
-  "Şakşuka": {
-    id: "saksuka",
-    name: "Şakşuka",
-    category: "salad", // Bazen salata/meze kolununda olsa da tatlı yerine sunulmuş
-    calories: 140,
-    protein: 2,
+  "Şeftali / Nektari": {
+    id: "seftali-nektari",
+    name: "Şeftali / Nektari",
+    category: "dessert",
+    calories: 50,
+    protein: 1,
     carbs: 12,
-    fat: 10,
-    ingredients: ["Patlıcan", "Patates", "Yeşil biber", "Sarımsaklı domates sosu"],
-    description: "Kızarmış yaz sebzelerinin zeytinyağlı sarımsaklı domates sosu ile kaplanması.",
-    imageEmoji: "🍆"
+    fat: 0,
+    ingredients: ["Taze şeftali veya nektari"],
+    description: "Kadifemsi kabuğu veya pürüzsüz nektari seçeneği ile sulu yaz meyvesi.",
+    imageEmoji: "🍑"
+  },
+  "Elma": {
+    id: "elma",
+    name: "Elma",
+    category: "dessert",
+    calories: 52,
+    protein: 0.3,
+    carbs: 14,
+    fat: 0.2,
+    ingredients: ["Taze elma"],
+    description: "Kütür kütür, taze ve sulu mevsimlik elma.",
+    imageEmoji: "🍎"
   },
   "Muz": {
     id: "muz",
@@ -566,41 +604,41 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Potasyum zengini, doyurucu ve enerji verici şifa meyvesi.",
     imageEmoji: "🍌"
   },
-  "Tulumba": {
-    id: "tulumba",
-    name: "Tulumba",
-    category: "dessert",
-    calories: 280,
-    protein: 2,
-    carbs: 45,
-    fat: 11,
-    ingredients: ["Tulumba hamuru döküm", "Özel şerbet", "Tarçın"],
-    description: "Dışı çıtır çıtır şeritli, içi sulu şerbetli sevilen bir hamur tatlısı.",
-    imageEmoji: "🍯"
+  "Ayran": {
+    id: "ayran",
+    name: "Ayran",
+    category: "beverage",
+    calories: 75,
+    protein: 4,
+    carbs: 4,
+    fat: 4,
+    ingredients: ["Yoğurt", "Su", "Tuz"],
+    description: "Milli tuzlu ferahlık kaynağı, sindirim dostu probiyotik içecek.",
+    imageEmoji: "🥛"
   },
-  "Trileçe": {
-    id: "trilece",
-    name: "Trileçe",
+  "Tatlı": {
+    id: "tatli",
+    name: "Tatlı",
     category: "dessert",
-    calories: 310,
-    protein: 6,
-    carbs: 42,
-    fat: 13,
-    ingredients: ["Pandispanya kek", "Üç çeşit süt karışımı", "Karamel sosu kaplama"],
-    description: "Süt şerbetiyle ıslanmış yumuşacık balkan pandispanyasının karamelle rüyası.",
-    imageEmoji: "🍰"
-  },
-  "Bisküvili Pasta": {
-    id: "biskuvili-pasta",
-    name: "Bisküvili Pasta",
-    category: "dessert",
-    calories: 240,
+    calories: 250,
     protein: 4,
     carbs: 38,
     fat: 8,
-    ingredients: ["Petibör bisküvi", "Kakaolu puding", "Hindistan cevizi tozu"],
-    description: "Petibör bisküvilerin pudingle kat kat dizildiği, nostaljik anne pastası lezzeti.",
+    ingredients: ["Günlük tatlı çeşitleri"],
+    description: "Mutfak şeflerimizin her gün özenle hazırladığı günün tatlı sürprizi.",
     imageEmoji: "🍰"
+  },
+  "Karpuz": {
+    id: "karpuz",
+    name: "Karpuz",
+    category: "dessert",
+    calories: 40,
+    protein: 0.5,
+    carbs: 10,
+    fat: 0,
+    ingredients: ["Taze kesilmiş karpuz"],
+    description: "Sıcak yaz günlerinin en ferahlatıcı, sulu ve soğuk karpuz dilimleri.",
+    imageEmoji: "🍉"
   },
   "Kayısı": {
     id: "kayisi",
@@ -614,287 +652,306 @@ export const DISH_DATABASE: Record<string, DishDetails> = {
     description: "Kadifemsi kabuğuyla tatlı ve sulu yaz kayısısı.",
     imageEmoji: "🍑"
   },
-  "Çiğköfte": {
-    id: "cigkofte",
-    name: "Çiğköfte",
-    category: "salad", // Süt/tatlı yerinde bitkisel meze
-    calories: 120,
-    protein: 3,
-    carbs: 19,
-    fat: 4,
-    ingredients: ["İnce esmer bulgur", "İsot", "Salça", "Baharat karması", "Nar ekşisi", "Ceviz içi"],
-    description: "Geleneksel etsiz yoğurulan, acı ve ekşisi bol baharat şöleni.",
-    imageEmoji: "🧆"
-  },
-  "Kiraz": {
-    id: "kiraz",
-    name: "Kiraz",
+  "Meyve": {
+    id: "meyve",
+    name: "Meyve",
     category: "dessert",
-    calories: 60,
+    calories: 55,
     protein: 1,
-    carbs: 14,
+    carbs: 13,
     fat: 0,
-    ingredients: ["Kemalpaşa taze napolyon kirazı"],
-    description: "Haziran ayının parlayan incisi, sulu ve kıpkırmızı tatlı kiraz taneleri.",
-    imageEmoji: "🍒"
-  },
-  "Kadayıflı Dondurma": {
-    id: "kadayifli-dondurma",
-    name: "Kadayıflı Dondurma",
-    category: "dessert",
-    calories: 340,
-    protein: 5,
-    carbs: 48,
-    fat: 14,
-    ingredients: ["Kavrulmuş çıtır tel kadayıf", "Maraş usulü sade dondurma", "Antep fıstığı tozu"],
-    description: "Tereyağında kavrulmuş çıtır kadayıf telleri arasında soğuk Maraş dondurması uykusu.",
-    imageEmoji: "🍨"
+    ingredients: ["Taze mevsim meyveleri"],
+    description: "Vitamin deposu, taze toplanmış günün mevsimsel meyvesi.",
+    imageEmoji: "🍑"
   }
 };
 
-// Haziran 2026 Yemek Listesi (Görüntülenen tabloda tam 30 gün)
-export const JUNE_2026_MENU: DayMenu[] = [
+// Temmuz 2026 Yemek Listesi
+export const JULY_2026_MENU: DayMenu[] = [
   {
-    date: "2026-06-01",
-    dayName: "Pazartesi",
-    mainDish: "Taze Fasulye",
-    sideDish: "Bulgur Pilavı",
-    saladAppetizer: "Cacık",
-    dessertFruitBeverage: "Kek",
-    isWeekend: false,
-    isHandwrittenCorrection: true,
-    originalMeals: {
-      mainDish: "Orman Kebabı",
-      sideDish: "Pilav",
-      saladAppetizer: "Mor Lahana Salatası",
-      dessertFruitBeverage: "Ayran"
-    },
-    note: "Elde yazılan kurşun kalem düzeltmesiyle Salı menüsü ile yer değiştirilmiştir."
-  },
-  {
-    date: "2026-06-02",
-    dayName: "Salı",
-    mainDish: "Orman Kebabı",
-    sideDish: "Pilav",
-    saladAppetizer: "Mor Lahana Salatası",
-    dessertFruitBeverage: "Ayran",
-    isWeekend: false,
-    isHandwrittenCorrection: true,
-    originalMeals: {
-      mainDish: "Taze Fasulye",
-      sideDish: "Bulgur Pilavı",
-      saladAppetizer: "Cacık",
-      dessertFruitBeverage: "Kek"
-    },
-    note: "Elde yazılan kurşun kalem düzeltmesiyle Pazartesi menüsü ile yer değiştirilmiştir."
-  },
-  {
-    date: "2026-06-03",
+    date: "2026-07-01",
     dayName: "Çarşamba",
-    mainDish: "Biber Dolması",
-    sideDish: "Su Böreği",
-    saladAppetizer: "Karışık Salata",
-    dessertFruitBeverage: "Yoğurt",
+    soup: "Düğün Çorbası",
+    mainDish: "Etli Nohut",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Havuç Tarator",
+    dessertFruitBeverage: "Kavun",
     isWeekend: false
   },
   {
-    date: "2026-06-04",
+    date: "2026-07-02",
     dayName: "Perşembe",
-    mainDish: "Dana Rosto",
-    sideDish: "Pilav",
-    saladAppetizer: "Kabak Yoğurtlusu",
-    dessertFruitBeverage: "Erik",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-05",
-    dayName: "Cuma",
-    mainDish: "Tavuk Döner-Cips-Lavaş",
-    sideDish: "Pilav",
-    saladAppetizer: "Çoban Salata",
-    dessertFruitBeverage: "İçecek",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-06",
-    dayName: "Cumartesi",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-07",
-    dayName: "Pazar",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-08",
-    dayName: "Pazartesi",
-    mainDish: "Etli Patates",
-    sideDish: "Bulgur Pilavı",
-    saladAppetizer: "Cacık",
-    dessertFruitBeverage: "Şakşuka",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-09",
-    dayName: "Salı",
-    mainDish: "Fırın Tavuk (Baget)",
-    sideDish: "Makarna",
-    saladAppetizer: "Gavurdağı Salatası",
-    dessertFruitBeverage: "İçecek",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-10",
-    dayName: "Çarşamba",
-    mainDish: "Saç Kavurma",
-    sideDish: "Pilav",
-    saladAppetizer: "Cacık",
-    dessertFruitBeverage: "Muz",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-11",
-    dayName: "Perşembe",
-    mainDish: "Karnıyarık",
-    sideDish: "Pilav",
-    saladAppetizer: "Köz Biber Yoğurtlu",
-    dessertFruitBeverage: "Tulumba",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-12",
-    dayName: "Cuma",
-    mainDish: "Karışık Izgara",
-    sideDish: "Pilav",
+    soup: "Tavuk Suyu Çorbası",
+    mainDish: "İzmir Köfte",
+    sideDish: "Pirinç Pilavı",
     saladAppetizer: "Salata",
-    dessertFruitBeverage: "İçecek",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-13",
-    dayName: "Cumartesi",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-14",
-    dayName: "Pazar",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-15",
-    dayName: "Pazartesi",
-    mainDish: "Paşa Kebabı",
-    sideDish: "Bulgur Pilavı",
-    saladAppetizer: "Cacık",
-    dessertFruitBeverage: "Trileçe",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-16",
-    dayName: "Salı",
-    mainDish: "Mantı",
-    sideDish: "Su Böreği",
-    saladAppetizer: "Patates Salatası",
-    dessertFruitBeverage: "Bisküvili Pasta",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-17",
-    dayName: "Çarşamba",
-    mainDish: "Pide",
-    sideDish: "Keşkek",
-    saladAppetizer: "Salata",
-    dessertFruitBeverage: "İçecek",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-18",
-    dayName: "Perşembe",
-    mainDish: "Tavuk Fajita",
-    sideDish: "Makarna",
-    saladAppetizer: "Karışık Salata",
-    dessertFruitBeverage: "Kayısı",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-19",
-    dayName: "Cuma",
-    mainDish: "Çiftlik Kebabı",
-    sideDish: "Pilav",
-    saladAppetizer: "Biber-Patlıcan Yoğurtlu",
-    dessertFruitBeverage: "Çiğköfte",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-20",
-    dayName: "Cumartesi",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-21",
-    dayName: "Pazar",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-22",
-    dayName: "Pazartesi",
-    mainDish: "Tavuk Sote",
-    sideDish: "Pilav",
-    saladAppetizer: "Mevsim Salata",
-    dessertFruitBeverage: "Ayran",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-23",
-    dayName: "Salı",
-    mainDish: "Tas Kebabı",
-    sideDish: "Bulgur Pilavı",
-    saladAppetizer: "Cacık",
     dessertFruitBeverage: "Kiraz",
     isWeekend: false
   },
   {
-    date: "2026-06-24",
-    dayName: "Çarşamba",
-    mainDish: "Beşamel Soslu Tavuk",
-    sideDish: "Makarna",
-    saladAppetizer: "Mor Lahana Turşusu",
-    dessertFruitBeverage: "Kadayıflı Dondurma",
+    date: "2026-07-03",
+    dayName: "Cuma",
+    soup: "Ezogelin Çorbası",
+    mainDish: "Et Döner Lavaş Cips",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Salata",
+    dessertFruitBeverage: "İçecek",
     isWeekend: false
   },
   {
-    date: "2026-06-25",
+    date: "2026-07-04",
+    dayName: "Cumartesi",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-05",
+    dayName: "Pazar",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-06",
+    dayName: "Pazartesi",
+    soup: "Şehriye Çorbası",
+    mainDish: "Etli Kuru Fasülye",
+    sideDish: "Pilav",
+    saladAppetizer: "Cacık",
+    dessertFruitBeverage: "Şeftali / Nektari",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-07",
+    dayName: "Salı",
+    soup: "Domates Çorbası",
+    mainDish: "Tas Kebabı",
+    sideDish: "Bulgur Pilavı",
+    saladAppetizer: "Yoğurt",
+    dessertFruitBeverage: "Elma",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-08",
+    dayName: "Çarşamba",
+    soup: "Yayla Çorbası",
+    mainDish: "Dana Rosto + Püre",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Sütlaç",
+    dessertFruitBeverage: "Muz",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-09",
     dayName: "Perşembe",
+    soup: "Şehriye Çorbası",
+    mainDish: "Karışık Izgara / Lavaş / Patate",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Salata",
+    dessertFruitBeverage: "Ayran",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-10",
+    dayName: "Cuma",
+    soup: "Ezogelin Çorbası",
+    mainDish: "Tavuk Döner - Cips - Lavaş",
+    sideDish: "Pilav",
+    saladAppetizer: "Haydari",
+    dessertFruitBeverage: "İçecek",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-11",
+    dayName: "Cumartesi",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-12",
+    dayName: "Pazar",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-13",
+    dayName: "Pazartesi",
+    soup: "Domates Çorbası",
+    mainDish: "Taze Fasülye",
+    sideDish: "Sebzeli Bulgur Pilavı",
+    saladAppetizer: "Cacık",
+    dessertFruitBeverage: "Tatlı",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-14",
+    dayName: "Salı",
+    soup: "Tavuk Suyu Çorbası",
+    mainDish: "Karışık Kızartma + Sos",
+    sideDish: "Gül Böreği",
+    saladAppetizer: "Çiğ Köfte",
+    dessertFruitBeverage: "Yoğurt",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-15",
+    dayName: "Çarşamba",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "15 Temmuz Demokrasi ve Milli Birlik Günü Resmi Tatili."
+  },
+  {
+    date: "2026-07-16",
+    dayName: "Perşembe",
+    soup: "Yayla Çorbası",
+    mainDish: "Misket Köfte",
+    sideDish: "Pilav",
+    saladAppetizer: "Yoğurt",
+    dessertFruitBeverage: "Karpuz",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-17",
+    dayName: "Cuma",
+    soup: "Ezogelin Çorbası",
+    mainDish: "Et Döner Lavaş Cips",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Salata",
+    dessertFruitBeverage: "İçecek",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-18",
+    dayName: "Cumartesi",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-19",
+    dayName: "Pazar",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-20",
+    dayName: "Pazartesi",
+    soup: "Soğuk Çorba",
+    mainDish: "Fırında Tavuk But",
+    sideDish: "Pilav",
+    saladAppetizer: "Salata",
+    dessertFruitBeverage: "İçecek",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-21",
+    dayName: "Salı",
+    soup: "Mercimek Çorbası",
+    mainDish: "Mantı",
+    sideDish: "Patates Salatası",
+    saladAppetizer: "Magnolia",
+    dessertFruitBeverage: "İçecek",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-22",
+    dayName: "Çarşamba",
+    soup: "Tavuk Suyu Çorbası",
+    mainDish: "İzmir Köfte",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Salata",
+    dessertFruitBeverage: "Kiraz",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-23",
+    dayName: "Perşembe",
+    soup: "Ezogelin Çorbası",
+    mainDish: "Beşamel Soslu Tavuk",
+    sideDish: "Makarna",
+    saladAppetizer: "Haydari",
+    dessertFruitBeverage: "Salata",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-24",
+    dayName: "Cuma",
+    soup: "Yayla Çorbası",
+    mainDish: "Karışık Izgara / Lavaş",
+    sideDish: "Pirinç Pilavı",
+    saladAppetizer: "Salata",
+    dessertFruitBeverage: "İçecek",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-25",
+    dayName: "Cumartesi",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-26",
+    dayName: "Pazar",
+    mainDish: "-",
+    sideDish: "-",
+    saladAppetizer: "-",
+    dessertFruitBeverage: "-",
+    isWeekend: true,
+    note: "Hafta sonu tatili."
+  },
+  {
+    date: "2026-07-27",
+    dayName: "Pazartesi",
+    soup: "Şehriye Çorbası",
+    mainDish: "Zeyt. Taze Fasülye",
+    sideDish: "Bulgur Pilavı",
+    saladAppetizer: "Cacık",
+    dessertFruitBeverage: "Tatlı",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-28",
+    dayName: "Salı",
+    soup: "Mercimek Çorbası",
+    mainDish: "Karnıyarık",
+    sideDish: "Pilav",
+    saladAppetizer: "Köz Biber Yoğurtlusu",
+    dessertFruitBeverage: "Kayısı",
+    isWeekend: false
+  },
+  {
+    date: "2026-07-29",
+    dayName: "Çarşamba",
+    soup: "Tavuk Suyu Çorbası",
     mainDish: "İslim Kebabı",
     sideDish: "Pilav",
     saladAppetizer: "Yoğurt",
@@ -902,50 +959,23 @@ export const JUNE_2026_MENU: DayMenu[] = [
     isWeekend: false
   },
   {
-    date: "2026-06-26",
-    dayName: "Cuma",
-    mainDish: "Et Döner-Cips-Lavaş",
+    date: "2026-07-30",
+    dayName: "Perşembe",
+    soup: "Yayla Çorbası",
+    mainDish: "Paşa Kebabı",
     sideDish: "Pilav",
-    saladAppetizer: "Karışık Salata",
-    dessertFruitBeverage: "İçecek",
+    saladAppetizer: "Cacık",
+    dessertFruitBeverage: "Meyve",
     isWeekend: false
   },
   {
-    date: "2026-06-27",
-    dayName: "Cumartesi",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-28",
-    dayName: "Pazar",
-    mainDish: "-",
-    sideDish: "-",
-    saladAppetizer: "-",
-    dessertFruitBeverage: "-",
-    isWeekend: true,
-    note: "Hafta sonu tatili."
-  },
-  {
-    date: "2026-06-29",
-    dayName: "Pazartesi",
-    mainDish: "Tavuk Şiş-Cips-Lavaş",
-    sideDish: "Pilav",
+    date: "2026-07-31",
+    dayName: "Cuma",
+    soup: "Ezogelin Çorbası",
+    mainDish: "Et Döner Lavaş Cips",
+    sideDish: "Pirinç Pilavı",
     saladAppetizer: "Salata",
     dessertFruitBeverage: "İçecek",
-    isWeekend: false
-  },
-  {
-    date: "2026-06-30",
-    dayName: "Salı",
-    mainDish: "Taze Fasulye",
-    sideDish: "Spagetti",
-    saladAppetizer: "Cacık",
-    dessertFruitBeverage: "Kek",
     isWeekend: false
   }
 ];

@@ -73,12 +73,16 @@ export default function MealDetailDrawer({
     };
   };
 
-  const dishes = [
+  const dishes = [];
+  if (day.soup) {
+    dishes.push({ type: "Çorba", data: getDish(day.soup), color: "from-purple-500/10 to-purple-500/5 border-purple-500/10" });
+  }
+  dishes.push(
     { type: "Ana Yemek", data: getDish(day.mainDish), color: "from-amber-500/10 to-amber-500/5 border-amber-500/10" },
     { type: "Yardımcı Yemek", data: getDish(day.sideDish), color: "from-blue-500/10 to-blue-500/5 border-blue-500/10" },
     { type: "Salata / Meze", data: getDish(day.saladAppetizer), color: "from-emerald-500/10 to-emerald-500/5 border-emerald-500/10" },
     { type: "Tatlı / İçecek", data: getDish(day.dessertFruitBeverage), color: "from-rose-500/10 to-rose-500/5 border-rose-500/10" }
-  ];
+  );
 
   // Toplam besin değerleri
   const totalCalories = dishes.reduce((sum, d) => sum + d.data.calories, 0);
